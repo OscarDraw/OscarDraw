@@ -17,7 +17,7 @@
 ---
 
 ### 🚀 About Me
-- 🔭 Currently working as a **Senior Backend Developer**, building event-driven middlewares and enterprise integrations connecting **Shopify, VTEX, SAP Business One, Salesforce, and SuiteCRM**.
+- 🔭 Currently working as a **Backend Developer**, building event-driven middlewares and enterprise integrations connecting **Shopify, VTEX, SAP Business One, Salesforce, and SuiteCRM**.
 - 🌱 Currently deepening my expertise in **Go**, **distributed systems**, and **workflow automation**.
 - 💬 Ask me about **PHP (Symfony, Zend), REST & GraphQL APIs, Webhooks, Docker, and ERP/E-commerce integrations**.
 - 🌎 Based in **Colombia** — open to remote opportunities across **LATAM & Worldwide**.
